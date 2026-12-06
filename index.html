@@ -851,6 +851,9 @@
       href="https://fonts.googleapis.com/css?family=M+PLUS+Rounded+1c"
       rel="stylesheet"
     />
+    <!-- Seasonal decorations are enabled in December and January. -->
+    <link rel="stylesheet" href="assets/css/winter.css" />
+    <script src="assets/js/winter.js" defer></script>
   </head>
 
   <body data-spy="scroll" data-target=".header" data-offset="50">
@@ -858,6 +861,7 @@
     <div id="preloader"></div>
     <!-- header section start -->
     <header class="header">
+      <div class="winter-lights" data-winter hidden aria-hidden="true"></div>
       <div class="container">
         <div class="row flexbox-center">
           <div class="col-lg-2 col-md-3 col-6">
@@ -891,6 +895,37 @@
     <section class="hero-area hero-v2" id="home">
       <div class="hv2-overlay"></div>
       <div class="hv2-grid"></div>
+      <div class="winter-snow" data-winter hidden aria-hidden="true"></div>
+      <div class="winter-ornaments" data-winter hidden aria-hidden="true">
+        <svg viewBox="0 0 180 220" fill="none" focusable="false">
+          <defs>
+            <radialGradient id="winter-gold" cx="0.3" cy="0.25" r="0.8">
+              <stop stop-color="#ffe9b0" />
+              <stop offset="1" stop-color="#b88436" />
+            </radialGradient>
+            <radialGradient id="winter-red" cx="0.3" cy="0.25" r="0.8">
+              <stop stop-color="#e89588" />
+              <stop offset="1" stop-color="#9c3d44" />
+            </radialGradient>
+          </defs>
+          <g class="winter-ornament winter-ornament--gold">
+            <path d="M50 0v92" stroke="#e7ca8f" stroke-opacity=".6" />
+            <rect x="44" y="91" width="12" height="9" rx="2" fill="#ead3a2" />
+            <circle cx="50" cy="125" r="28" fill="url(#winter-gold)" />
+            <path d="M23 121c17 10 37 10 54 0M25 137c15-9 35-9 50 0" stroke="#fff2cb" stroke-opacity=".65" stroke-width="2" />
+            <path d="M50 103v44" stroke="#fff2cb" stroke-opacity=".35" />
+          </g>
+          <g class="winter-ornament winter-ornament--red">
+            <path d="M116 0v135" stroke="#e7ca8f" stroke-opacity=".6" />
+            <rect x="109" y="134" width="14" height="10" rx="2" fill="#ead3a2" />
+            <circle cx="116" cy="174" r="34" fill="url(#winter-red)" />
+            <g stroke="#ffe8cf" stroke-width="1.5" stroke-linecap="round">
+              <path d="M116 153v42M98 163l36 22M98 185l36-22M111 157l5 5 5-5M111 191l5-5 5 5M101 164l2 7-7 1M136 177l-7 1 2 7M96 177l7 1-2 7M131 164l-2 7 7 1" />
+            </g>
+          </g>
+          <path d="m155 53 3 10 10 3-10 3-3 10-3-10-10-3 10-3Z" fill="#f2d69b" />
+        </svg>
+      </div>
       <div class="container hv2-container">
         <div class="row align-items-center">
           <div class="col-lg-7">
@@ -911,6 +946,19 @@
               № 1. Бързо, безопасно и на достъпна цена - за домакинство, бизнес
               и туризъм, всеки ден от 08:00 до 20:00 ч.
             </p>
+            <div class="winter-greeting" data-winter hidden>
+              <svg viewBox="0 0 48 56" fill="none" aria-hidden="true" focusable="false">
+                <path d="m24 7 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z" fill="#f1d599" />
+                <path d="m24 22-12 13h7L8 46h32L29 35h7L24 22Z" fill="#8ac6b1" />
+                <path d="M24 46v7M17 39l14 3" stroke="#f1d599" stroke-width="2" stroke-linecap="round" />
+                <circle cx="23" cy="32" r="2" fill="#f1d599" />
+                <circle cx="29" cy="40" r="2" fill="#e89588" />
+              </svg>
+              <div>
+                <strong>Топли и светли празници!</strong>
+                <span>С пожелания от екипа на Булгаз 12</span>
+              </div>
+            </div>
             <div class="hv2-actions">
               <a href="#services" class="hv2-btn-solid">
                 <i class="icofont icofont-arrow-right"></i>
@@ -965,6 +1013,10 @@
           <div class="hv2-mouse"></div>
         </a>
       </div>
+      <svg class="winter-snowbank" data-winter hidden viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 19C180 41 290 0 480 20S800 42 1000 17s290 2 440 5v18H0Z" fill="#dcebf5" fill-opacity=".65" />
+        <path d="M0 29C200 8 320 38 530 29s350-15 540 0 270-8 370-2v13H0Z" fill="#fff" />
+      </svg>
     </section>
     <!-- hero area end -->
     <!-- about section start -->
@@ -2439,6 +2491,11 @@
       }
     </style>
     <footer class="footer-modern" id="contact">
+      <div class="winter-footer" data-winter hidden>
+        <span aria-hidden="true">✧</span>
+        <p>Топли празници и уютна зима! <span>От екипа на Булгаз 12</span></p>
+        <span aria-hidden="true">✧</span>
+      </div>
       <!-- Stats bar -->
       <div class="footer-stats-bar">
         <div class="footer-stat">
